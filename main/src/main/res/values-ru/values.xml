@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_home">Дом</string>
+    <string name="title_chat">Чат</string>
+    <string name="title_convert">Конвертация</string>
+    <string name="title_profile">Профиль</string>
+</resources>

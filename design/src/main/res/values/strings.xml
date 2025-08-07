@@ -1,0 +1,18 @@
+<resources>
+
+    <string name="image_description">image</string>
+    <string name="welcome">Welcome</string>
+    <string name="by_track_dealer">by TrackDealer</string>
+    <string name="continue_unauthorized">Continue unauthorized</string>
+    <string name="log_in">Log in</string>
+    <string name="sing_up">Sing up</string>
+    <string name="send_log_in">Send login</string>
+    <string name="send_password">Send password</string>
+    <string name="or">or</string>
+    <string name="show_password">Show password</string>
+    <string name="visibility_password">Visibility password</string>
+    <string name="photo_profile">Photo profile</string>
+    <string name="edit_photo_profile">Edit photo profile</string>
+    <string name="edit_language">Edit language</string>
+
+</resources>

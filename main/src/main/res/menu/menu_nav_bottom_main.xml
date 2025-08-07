@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:title="@string/title_home"
+        android:icon="@drawable/home"/>
+
+    <item
+        android:id="@+id/chatFragment"
+        android:title="@string/title_chat"
+        android:icon="@drawable/chat"/>
+
+    <item
+        android:id="@+id/currencyConverterFragment"
+        android:title="@string/title_convert"
+        android:icon="@drawable/convert"/>
+
+    <item
+        android:id="@+id/profileFragment"
+        android:title="@string/title_profile"
+        android:icon="@drawable/profile"/>
+</menu>

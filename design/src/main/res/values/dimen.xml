@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="text_size_8x">8sp</dimen>
+    <dimen name="text_size_12x">12sp</dimen>
+    <dimen name="text_size_14x">14sp</dimen>
+    <dimen name="text_size_16x">16sp</dimen>
+    <dimen name="text_size_18x">18sp</dimen>
+    <dimen name="text_size_20x">20sp</dimen>
+    <dimen name="text_size_22x">22sp</dimen>
+    <dimen name="text_size_24x">24sp</dimen>
+    <dimen name="text_size_36x">36sp</dimen>
+    <dimen name="text_size_48x">48sp</dimen>
+    <dimen name="text_size_56x">56sp</dimen>
+
+    <dimen name="padding_size_1x">1dp</dimen>
+    <dimen name="padding_size_2x">2dp</dimen>
+    <dimen name="padding_size_4x">4dp</dimen>
+    <dimen name="padding_size_6x">6dp</dimen>
+    <dimen name="padding_size_8x">8dp</dimen>
+    <dimen name="padding_size_10x">10dp</dimen>
+    <dimen name="padding_size_12x">12dp</dimen>
+    <dimen name="padding_size_14x">14dp</dimen>
+    <dimen name="padding_size_16x">16dp</dimen>
+    <dimen name="padding_size_18x">18dp</dimen>
+    <dimen name="padding_size_20x">20dp</dimen>
+    <dimen name="padding_size_22x">22dp</dimen>
+    <dimen name="padding_size_24x">24dp</dimen>
+    <dimen name="padding_size_48x">48dp</dimen>
+
+    <dimen name="margin_size_1x">1dp</dimen>
+    <dimen name="margin_size_2x">2dp</dimen>
+    <dimen name="margin_size_4x">4dp</dimen>
+    <dimen name="margin_size_6x">6dp</dimen>
+    <dimen name="margin_size_8x">8dp</dimen>
+    <dimen name="margin_size_10x">10dp</dimen>
+    <dimen name="margin_size_12x">12dp</dimen>
+    <dimen name="margin_size_14x">14dp</dimen>
+    <dimen name="margin_size_16x">16dp</dimen>
+    <dimen name="margin_size_18x">18dp</dimen>
+    <dimen name="margin_size_20x">20dp</dimen>
+    <dimen name="margin_size_22x">22dp</dimen>
+    <dimen name="margin_size_24x">24dp</dimen>
+    <dimen name="margin_size_48x">48dp</dimen>
+
+    <dimen name="image_size_8x">8dp</dimen>
+    <dimen name="image_size_12x">12dp</dimen>
+    <dimen name="image_size_14x">14dp</dimen>
+    <dimen name="image_size_16x">16dp</dimen>
+    <dimen name="image_size_18x">18dp</dimen>
+    <dimen name="image_size_20x">20dp</dimen>
+    <dimen name="image_size_22x">22dp</dimen>
+    <dimen name="image_size_24x">24dp</dimen>
+    <dimen name="image_size_36x">36dp</dimen>
+    <dimen name="image_size_48x">48dp</dimen>
+    <dimen name="image_size_56x">56dp</dimen>
+    <dimen name="image_size_64x">64dp</dimen>
+    <dimen name="image_size_120x">120dp</dimen>
+    <dimen name="image_size_240x">120dp</dimen>
+
+</resources>

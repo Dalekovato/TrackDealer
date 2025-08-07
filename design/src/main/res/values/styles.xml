@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AuthButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@color/button_blue</item>
+        <item name="rippleColor">@color/button_blue_ripple</item>
+        <item name="android:textColor">@android:color/white</item>
+
+    </style>
+</resources>

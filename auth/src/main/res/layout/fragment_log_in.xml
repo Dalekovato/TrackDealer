@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/background_milk"
+    android:orientation="vertical"
+    tools:context=".presentation.LogInFragment">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:paddingTop="@dimen/text_size_36x"
+        android:text="@string/welcome"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size_48x" />
+
+    <EditText
+        android:id="@+id/loginField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="@dimen/text_size_48x"
+        android:layout_marginTop="@dimen/image_size_20x"
+        android:layout_marginEnd="@dimen/text_size_48x"
+        android:background="@drawable/edittext_background_default"
+        android:hint="@string/send_log_in"
+        android:inputType="textEmailAddress"
+        android:maxLength="30"
+        android:padding="@dimen/padding_size_12x"
+        android:singleLine="true"
+        android:textSize="@dimen/text_size_14x" />
+
+    <LinearLayout
+        android:id="@+id/passwordField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/edittext_background_default"
+        android:layout_marginTop="@dimen/margin_size_4x"
+        android:layout_marginStart="@dimen/text_size_48x"
+        android:layout_marginEnd="@dimen/text_size_48x"
+        android:layout_gravity="center"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/passwordTextField"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edittext_background_white"
+            android:layout_margin="@dimen/margin_size_2x"
+            android:hint="@string/send_password"
+            android:inputType="textPassword"
+            android:maxLength="20"
+            android:padding="10dp"
+            android:singleLine="true"
+            android:textSize="@dimen/text_size_14x" />
+
+        <ImageButton
+            android:id="@+id/passwordIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginEnd="@dimen/margin_size_8x"
+            android:background="@drawable/edittext_background_white"
+            android:contentDescription="@string/visibility_password"
+            android:src="@drawable/visibility"
+            />
+
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/loginButton"
+        style="@style/AuthButtonStyle"
+        android:layout_width="@dimen/image_size_120x"
+        android:layout_height="@dimen/image_size_64x"
+        android:layout_gravity="center"
+        android:layout_margin="@dimen/margin_size_12x"
+        android:text="@string/log_in"
+        android:textAllCaps="false"
+        android:textSize="@dimen/text_size_12x" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/signupTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="@dimen/margin_size_2x"
+            android:text="@string/sing_up"
+            android:textColor="@color/button_green"
+            android:textSize="@dimen/text_size_14x" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="@dimen/margin_size_2x"
+            android:text="@string/or"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/continueUnauthorizedTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="@dimen/margin_size_2x"
+            android:text="@string/continue_unauthorized"
+            android:textColor="@color/button_green"
+            android:textSize="@dimen/text_size_14x" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="@dimen/margin_size_20x"
+        android:layout_marginBottom="125dp"
+        android:text="@string/by_track_dealer"
+        android:textColor="@color/black" />
+
+</LinearLayout>

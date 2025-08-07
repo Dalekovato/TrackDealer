@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".presentation.SignUpFragment">
+
+    <FrameLayout
+        android:id="@+id/photoProfileContainer"
+        android:layout_width="@dimen/image_size_120x"
+        android:layout_height="@dimen/image_size_120x"
+        android:layout_margin="@dimen/margin_size_6x"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/photoProfile"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/photo_profile"
+            android:src="@drawable/person" />
+
+        <ImageButton
+            android:id="@+id/editPhotoProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:alpha="0.4"
+            android:contentDescription="@string/edit_photo_profile"
+            android:src="@drawable/edit" />
+
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

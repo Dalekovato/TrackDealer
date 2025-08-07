@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="image_description">Картинка</string>
+    <string name="welcome">Добро пожаловать</string>
+    <string name="by_track_dealer">by TrackDealer</string>
+    <string name="continue_unauthorized">Продолжить неавторизованным</string>
+    <string name="log_in">Войти</string>
+    <string name="sing_up">Регистрация</string>
+    <string name="send_log_in">Ввод логина</string>
+    <string name="send_password">Ввод пароля</string>
+    <string name="or">или</string>
+    <string name="show_password">Показать пароль</string>
+    <string name="visibility_password">Показ пароля</string>
+    <string name="photo_profile">Фото профиля</string>
+    <string name="edit_photo_profile">Сменить фото профиля</string>
+    <string name="edit_language">Сменить язык</string>
+
+</resources>
